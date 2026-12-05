@@ -11,7 +11,7 @@ object Versions {
   val ulid       = "2026.2.5"
   val zio        = "2.1.27"
   val zioConfig  = "4.1.3"
-  val zioHttp    = "3.11.6"
+  val zioHttp    = "3.12.0"
   val zioJson    = "1.1.3"
   val zioKafka   = "4.2.0"
   val zioLogging = "2.5.5"
