@@ -7,6 +7,6 @@ addSbtPlugin("org.scoverage"      % "sbt-scoverage"       % "2.4.4")
 addSbtPlugin("ch.epfl.scala"      % "sbt-bloop"           % "2.1.4")
 addSbtPlugin("ch.epfl.scala"      % "sbt-scalafix"        % "0.14.10")
 //addSbtPlugin("ch.epfl.scala"  % "sbt-scalafix"           % "0.14.6")
-//addDependencyTreePlugin
+addDependencyTreePlugin
 addSbtPlugin("com.timushev.sbt"   % "sbt-updates"         % "0.7.1")
 addSbtPlugin("io.stryker-mutator" % "sbt-stryker4s"       % "1.1.1")
