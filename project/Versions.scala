@@ -10,7 +10,7 @@ object Versions {
   val sttp       = "4.1.5"
   val ulid       = "2026.2.5"
   val zio        = "2.1.27"
-  val zioConfig  = "4.1.2"
+  val zioConfig  = "4.1.3"
   val zioHttp    = "3.11.6"
   val zioJson    = "1.1.2"
   val zioKafka   = "4.1.0"
