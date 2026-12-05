@@ -1,0 +1,2 @@
+# JDK for this project, the same major as CI and the Docker image. Apply with: sdk env
+java=21.0.13.0+9-zulu
