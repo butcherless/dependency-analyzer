@@ -41,6 +41,7 @@ lazy val application = (project in file("application"))
       zioKafka,
       zioLogging
     ),
+    dependencyOverrides ++= kafkaOverrides,
     Test / fork                := true,
     Test / envVars             := Map(
       "DL_FILENAME"   -> "/tmp/dep-list.log",
@@ -59,7 +60,9 @@ lazy val integration = (project in file("integration"))
   .settings(
     name           := "dependency-analyzer-int",
     publish / skip := true,
-    commonSettings
+    commonSettings,
+    // dependencyOverrides doesn't carry over through dependsOn
+    dependencyOverrides ++= kafkaOverrides
   )
 
 lazy val scraper = (project in file("scraper"))

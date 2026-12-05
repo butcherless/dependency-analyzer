@@ -25,6 +25,12 @@ object Dependencies {
   lazy val zioLogging = "dev.zio" %% "zio-logging-slf4j" % Versions.zioLogging
   lazy val zioKafka   = "dev.zio" %% "zio-kafka"         % Versions.zioKafka
 
+  // Transitive dependencies of zio-kafka forced for known vulnerabilities (dependencyOverrides)
+  lazy val kafkaOverrides: Seq[ModuleID] = Seq(
+    "at.yawk.lz4"      % "lz4-java"    % Versions.lz4Java,
+    "org.xerial.snappy" % "snappy-java" % Versions.snappyJava
+  )
+
   // scraper
   lazy val scalaScraper = "net.ruippeixotog" %% "scala-scraper" % Versions.scraper
 
