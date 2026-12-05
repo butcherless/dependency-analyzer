@@ -4,7 +4,7 @@ object Versions {
   val figlet4s   = "1.0.0"
   val json4s     = "4.0.7"
   val justSemver = "1.4.0"
-  val logback    = "1.6.7"
+  val logback    = "1.6.8"
   val scalatest  = "3.2.20"
   val scraper    = "3.3.0"
   val sttp       = "4.1.2"
