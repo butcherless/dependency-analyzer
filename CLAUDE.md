@@ -78,6 +78,8 @@ These caused real failures, so don't re-diagnose them:
 ## Versioning policy
 
 - **Scala**: always the latest LTS or newer (`project/Versions.scala`), never a mainline release. Renovate can't track this bare string, so check it with the `bump-versions` skill.
+- **JDK**: Java 21 LTS. `.sdkmanrc` sets it locally (`sdk env`); keep CI (`.github/actions/setup-jdk`) and `dockerBaseImage` in `build.sbt` on the same major.
 - **Everything else** (libraries, sbt plugins, sbt, scalafmt): Renovate tracks and automerges these (`renovate.json`), so no manual check is needed. The exception is `confluentinc/cp-kafka`, which has automerge off because no CI job starts it.
+- **Library versions** reach Renovate through the `// renovate:` comment above each one in `project/Versions.scala`: its sbt manager parses each file alone, so it can't resolve `Versions.x` from `Dependencies.scala`. A version without that comment is not tracked.
 
 A tuple pattern as a `for`-generator's LHS (`(a, b, c, d) <- x <&> y`) needs `withFilter`, which `ZIO` doesn't provide under stricter Scala 3 inference. Bind one name and use `._1` instead.
