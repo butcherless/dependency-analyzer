@@ -5,7 +5,6 @@ object Dependencies {
   //
   // production code
   //
-  lazy val typesafeConfig = "com.typesafe"    % "config"                % Versions.config
   lazy val json4s         = "org.json4s"     %% "json4s-native"         % Versions.json4s
   lazy val logback        = "ch.qos.logback"  % "logback-classic"       % Versions.logback
   lazy val justSemver     = "io.kevinlee"    %% "just-semver-core"      % Versions.justSemver
@@ -14,7 +13,6 @@ object Dependencies {
 
   lazy val sttpCore     = "com.softwaremill.sttp.client4" %% "core"                          % Versions.sttp
   lazy val sttpZio      = "com.softwaremill.sttp.client4" %% "zio"                           % Versions.sttp
-  lazy val sttpAsyncZio = "com.softwaremill.sttp.client4" %% "async-http-client-backend-zio" % Versions.sttp
   lazy val sttpZioJson  = "com.softwaremill.sttp.client4" %% "zio-json"                      % Versions.sttp
 
   lazy val ulid = "org.wvlet.airframe" %% "airframe-ulid" % Versions.ulid
@@ -37,5 +35,4 @@ object Dependencies {
   // testing code
   //
   lazy val scalaTest    = "org.scalatest" %% "scalatest"         % Versions.scalatest % Test
-  lazy val zioKafkaTest = "dev.zio"       %% "zio-kafka-testkit" % Versions.zioKafka  % Test
 }
