@@ -49,7 +49,7 @@ lazy val application = (project in file("application"))
     Compile / mainClass        := Some("com.cmartin.utils.DependencyAnalyzerApp"),
     assembly / mainClass       := Some("com.cmartin.utils.DependencyAnalyzerApp"),
     assembly / assemblyJarName := "depAnalyzerApp.jar",
-    dockerBaseImage            := "eclipse-temurin:17-jdk"
+    dockerBaseImage            := "eclipse-temurin:21-jdk"
   )
   .enablePlugins(JavaAppPackaging)
   .enablePlugins(DockerPlugin)
