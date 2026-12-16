@@ -15,7 +15,7 @@ object Versions {
   // renovate: datasource=maven depName=net.ruippeixotog:scala-scraper_3
   val scraper    = "3.3.0"
   // renovate: datasource=maven depName=com.softwaremill.sttp.client4:core_3
-  val sttp       = "4.1.5"
+  val sttp       = "4.1.6"
   // renovate: datasource=maven depName=org.wvlet.airframe:airframe-ulid_3
   val ulid       = "2026.2.5"
   // renovate: datasource=maven depName=dev.zio:zio_3
