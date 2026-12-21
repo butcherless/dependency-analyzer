@@ -19,7 +19,7 @@ object Versions {
   // renovate: datasource=maven depName=org.wvlet.airframe:airframe-ulid_3
   val ulid       = "2026.2.5"
   // renovate: datasource=maven depName=dev.zio:zio_3
-  val zio        = "2.1.27"
+  val zio        = "2.1.28"
   // renovate: datasource=maven depName=dev.zio:zio-config_3
   val zioConfig  = "4.1.3"
   // renovate: datasource=maven depName=dev.zio:zio-http_3
