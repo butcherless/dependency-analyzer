@@ -23,7 +23,7 @@ object Versions {
   // renovate: datasource=maven depName=dev.zio:zio-config_3
   val zioConfig  = "4.1.3"
   // renovate: datasource=maven depName=dev.zio:zio-http_3
-  val zioHttp    = "3.12.0"
+  val zioHttp    = "3.12.1"
   // renovate: datasource=maven depName=dev.zio:zio-json_3
   val zioJson    = "1.1.3"
   // renovate: datasource=maven depName=dev.zio:zio-kafka_3
