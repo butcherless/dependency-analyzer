@@ -9,7 +9,7 @@ object Versions {
   // renovate: datasource=maven depName=io.kevinlee:just-semver-core_3
   val justSemver = "1.4.0"
   // renovate: datasource=maven depName=ch.qos.logback:logback-classic
-  val logback    = "1.6.8"
+  val logback    = "1.6.10"
   // renovate: datasource=maven depName=org.scalatest:scalatest_3
   val scalatest  = "3.2.20"
   // renovate: datasource=maven depName=net.ruippeixotog:scala-scraper_3
