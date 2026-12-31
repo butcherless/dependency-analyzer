@@ -7,7 +7,7 @@ object Versions {
   // renovate: datasource=maven depName=org.json4s:json4s-native_3
   val json4s     = "4.0.7"
   // renovate: datasource=maven depName=io.kevinlee:just-semver-core_3
-  val justSemver = "1.4.0"
+  val justSemver = "1.5.0"
   // renovate: datasource=maven depName=ch.qos.logback:logback-classic
   val logback    = "1.6.10"
   // renovate: datasource=maven depName=org.scalatest:scalatest_3
